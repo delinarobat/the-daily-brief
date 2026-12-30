@@ -1,0 +1,9 @@
+{
+  "name": "the-daily-brief",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@vercel/og": "^0.8.5",
+    "react": "^19.0.0"
+  }
+}
